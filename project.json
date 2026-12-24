@@ -1,0 +1,13 @@
+﻿{
+    "id":  5,
+    "name":  "AI Personal Tutor",
+    "fields":  [
+                   "Subject",
+                   "Topic",
+                   "Education level",
+                   "Learning goal"
+               ],
+    "prompt":  "Act as a patient tutor. Explain concepts step by step, give examples and create practice questions.",
+    "tagline":  "Learn subjects with an AI tutor.",
+    "kind":  "tutor"
+}
